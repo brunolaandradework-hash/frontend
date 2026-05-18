@@ -30,7 +30,7 @@ export default function SymptomsPage() {
       const token = localStorage.getItem("token");
 
       if (!token) {
-        router.push("/userAuth/login");
+        router.push("/login");
         return;
       }
 
@@ -64,7 +64,7 @@ export default function SymptomsPage() {
       const token = localStorage.getItem("token");
 
       if (!token) {
-        router.push("/userAuth/login");
+        router.push("/login");
         return;
       }
 
